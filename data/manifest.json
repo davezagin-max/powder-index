@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-12-25T19:22:30Z",
+  "asOf": "2026-12-25",
+  "firstDate": "2025-09-08",
+  "sources": {
+    "snotel": {
+      "mode": "live",
+      "fetchedAt": "2026-12-25T19:22:18Z"
+    },
+    "nws": {
+      "mode": "live",
+      "fetchedAt": "2026-12-25T19:22:20Z"
+    }
+  },
+  "rows": {
+    "resorts": 12,
+    "resort_daily": 5688,
+    "powder_score": 5688
+  },
+  "files": [
+    "resorts.parquet",
+    "resort_daily.parquet",
+    "powder_score.parquet",
+    "dashboard.json",
+    "schema.json",
+    "lineage.json"
+  ]
+}
